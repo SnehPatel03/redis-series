@@ -1,0 +1,44 @@
+# Dependencies
+node_modules/
+
+# Build output and test artifacts
+dist/
+build/
+coverage/
+.nyc_output/
+.turbo/
+.cache/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Logs and runtime files
+*.log
+logs/
+pids/
+*.pid
+*.pid.lock
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/launch.json
+!.vscode/tasks.json
+*.swp
+*.swo
+
+# Local Redis/database persistence files
+dump.rdb
+appendonly.aof
+*.db-shm
+*.db-wal
+
+# Nested repository metadata in course folders
+**/.git/
